@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Refugee Work Agency — Demo</title>
+  <meta name="description" content="Refugee Work Agency connects refugee talent with Dutch employers." />
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <div class="brand-badge">
+          <img src="assets/assetslogo.png" alt="Refugee Work Agency logo" loading="lazy">
+          <span class="brand-name" data-i18n="brand_name">Refugee Work Agency</span>
+        </div>
+      </div>
+
+      <nav class="nav-left" aria-label="Primary">
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#jobs" data-i18n="nav_jobs">Jobs</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="menu">
+        <button id="kebabBtn" class="kebab" aria-haspopup="true" aria-expanded="false" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="5" r="1.8"></circle>
+            <circle cx="12" cy="12" r="1.8"></circle>
+            <circle cx="12" cy="19" r="1.8"></circle>
+          </svg>
+        </button>
+        <div id="kebabMenu" class="menu-list" role="menu">
+          <div class="menu-item" data-lang="en"><span class="flag">🇬🇧</span> English</div>
+          <div class="menu-item" data-lang="nl"><span class="flag">🇳🇱</span> Nederlands</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <main class="hero" id="home">
+    <div class="hero-inner">
+      <h1 data-i18n="hero_title">Building opportunities for<br/>refugees in the Netherlands</h1>
+      <p data-i18n="hero_sub">We connect motivated talent with employers who value skills, diversity and inclusion.</p>
+    </div>
+
+    <!-- Feature cards over hero -->
+    <div class="feature-strip" id="about">
+      <article class="card" data-reveal>
+        <div class="icon">
+          <svg viewBox="0 0 64 64"><path d="M50.6 15.9c-3.4-3.4-9-3.4-12.4 0l-4.5 4.5-3-3c-2.6-2.6-6.8-2.6-9.4 0l-2.6 2.6c-1.3 1.3-1.3 3.3 0 4.6l8.2 8.2c1.3 1.3 3.3 1.3 4.6 0l10.8-10.8c1.3-1.3 3.3-1.3 4.6 0s1.3 3.3 0 4.6l-13.4 13.4c-2.6 2.6-6.8 2.6-9.4 0l-9.6-9.6-4.5 4.5 12.3 12.3c4.6 4.6 12.1 4.6 16.7 0l13.9-13.9c3.4-3.4 3.4-9 0-12.4z"/></svg>
+        </div>
+        <h3 data-i18n="f1_t">Job Matching</h3>
+        <p data-i18n="f1_d">Connecting refugees with suitable employment opportunities.</p>
+      </article>
+
+      <article class="card" data-reveal>
+        <div class="icon">
+          <svg viewBox="0 0 64 64"><path d="M4 24l28-12 28 12-28 12-28-12zm10 10.4v7.6c0 6 8 10 18 10s18-4 18-10v-7.6l-18 7.6-18-7.6z"/></svg>
+        </div>
+        <h3 data-i18n="f2_t">Training</h3>
+        <p data-i18n="f2_d">Providing skills development and vocational training programs.</p>
+      </article>
+
+      <article class="card" data-reveal>
+        <div class="icon">
+          <svg viewBox="0 0 64 64"><path d="M22 30c3.9 0 7-3.1 7-7s-3.1-7-7-7-7 3.1-7 7 3.1 7 7 7zm20 0c3.9 0 7-3.1 7-7s-3.1-7-7-7-7 3.1-7 7 3.1 7 7 7zM32 34c-7.7 0-14 4.5-14 10v4h28v-4c0-5.5-6.3-10-14-10z"/></svg>
+        </div>
+        <h3 data-i18n="f3_t">Employer Partnerships</h3>
+        <p data-i18n="f3_d">Collaborating with businesses to create inclusive work pipelines.</p>
+      </article>
+
+      <article class="card" data-reveal>
+        <div class="icon">
+          <svg viewBox="0 0 64 64"><path d="M22 30a8 8 0 1 0 0-16 8 8 0 0 0 0 16zm20 6c-5.5 0-10 3.6-10 8v4h24v-4c0-4.4-4.5-8-10-8h-4zm5-6a6 6 0 1 0 0-12 6 6 0 0 0 0 12z"/></svg>
+        </div>
+        <h3 data-i18n="f4_t">Support & Mentoring</h3>
+        <p data-i18n="f4_d">Offering guidance and assistance to help refugees succeed at work.</p>
+      </article>
+    </div>
+  </main>
+
+  <!-- ===== LATEST JOBS ===== -->
+  <section id="jobs" class="container" data-reveal>
+    <div class="section-head">
+      <h2 data-i18n="jobs_title">Latest jobs</h2>
+      <a style="padding:8px 12px;border:1px solid #e2e8f0;border-radius:10px" href="#" data-i18n="jobs_view_all">View all</a>
+    </div>
+
+    <div class="jobs">
+      <article class="job">
+        <h3 data-i18n="job1_t">Warehouse Orderpicker</h3>
+        <div class="meta"><small>Rotterdam</small> · <small data-i18n="full_time">Full-time</small> · <small>Logistics Co.</small></div>
+        <p class="muted" data-i18n="job1_d">Physical work, Dutch not required, shift-based.</p>
+        <div class="meta"><span class="chip" data-i18n="badge_no_dutch">No Dutch required</span><span class="chip" data-i18n="badge_shifts">Shifts</span></div>
+        <div class="meta" style="margin-top:10px"><a class="btn btn-primary" href="apply.html?job=warehouse-orderpicker-rotterdam">Apply</a></div>
+      </article>
+
+      <article class="job">
+        <h3 data-i18n="job2_t">Junior IT Support</h3>
+        <div class="meta"><small>Den Haag</small> · <small data-i18n="part_time">Part-time</small> · <small>TechHelp BV</small></div>
+        <p class="muted" data-i18n="job2_d">Helpdesk, ticketing, basic troubleshooting.</p>
+        <div class="meta"><span class="chip">Windows</span><span class="chip" data-i18n="chip_ticketing">Ticketing</span></div>
+        <div class="meta" style="margin-top:10px"><a class="btn btn-primary" href="apply.html?job=junior-it-support-denhaag">Apply</a></div>
+      </article>
+
+      <article class="job">
+        <h3 data-i18n="job3_t">Kitchen Assistant</h3>
+        <div class="meta"><small>Amsterdam</small> · <small data-i18n="flexible">Flexible</small> · <small>FreshEats</small></div>
+        <p class="muted" data-i18n="job3_d">Team player, food safety awareness a plus.</p>
+        <div class="meta"><span class="chip" data-i18n="chip_flexible_hours">Flexible hours</span><span class="chip" data-i18n="chip_entry_level">Entry level</span></div>
+        <div class="meta" style="margin-top:10px"><a class="btn btn-primary" href="apply.html?job=kitchen-assistant-amsterdam">Apply</a></div>
+      </article>
+
+      <article class="job">
+        <h3>Cleaning Staff</h3>
+        <div class="meta"><small>Utrecht</small> · <small>Part-time</small> · <small>CleanCo</small></div>
+        <p class="muted">Evening shifts, basic Dutch helpful but not required.</p>
+        <div class="meta"><span class="chip">Shifts</span><span class="chip">Entry level</span></div>
+        <div class="meta" style="margin-top:10px"><a class="btn btn-primary" href="apply.html?job=cleaning-staff-utrecht">Apply</a></div>
+      </article>
+
+      <article class="job">
+        <h3>Delivery Driver</h3>
+        <div class="meta"><small>Eindhoven</small> · <small>Full-time</small> · <small>QuickDeliver</small></div>
+        <p class="muted">Driving license B required, flexible working hours.</p>
+        <div class="meta"><span class="chip">Driving license</span><span class="chip">Full-time</span></div>
+        <div class="meta" style="margin-top:10px"><a class="btn btn-primary" href="apply.html?job=delivery-driver-eindhoven">Apply</a></div>
+      </article>
+
+      <article class="job">
+        <h3>Customer Service Assistant</h3>
+        <div class="meta"><small>Leiden</small> · <small>Full-time</small> · <small>ShopMart</small></div>
+        <p class="muted">Assisting customers in store, Dutch preferred.</p>
+        <div class="meta"><span class="chip">Retail</span><span class="chip">Customer service</span></div>
+        <div class="meta" style="margin-top:10px"><a class="btn btn-primary" href="apply.html?job=customer-service-assistant-leiden">Apply</a></div>
+      </article>
+
+      <article class="job">
+        <h3>Barista</h3>
+        <div class="meta"><small>Haarlem</small> · <small>Part-time</small> · <small>CoffeeSpot</small></div>
+        <p class="muted">Friendly service, no Dutch required, training provided.</p>
+        <div class="meta"><span class="chip">Hospitality</span><span class="chip">Entry level</span></div>
+        <div class="meta" style="margin-top:10px"><a class="btn btn-primary" href="apply.html?job=barista-haarlem">Apply</a></div>
+      </article>
+
+      <article class="job">
+        <h3>Warehouse Packer</h3>
+        <div class="meta"><small>Rotterdam</small> · <small>Full-time</small> · <small>FastShip</small></div>
+        <p class="muted">Packing goods, physical work, international team.</p>
+        <div class="meta"><span class="chip">Logistics</span><span class="chip">No Dutch required</span></div>
+        <div class="meta" style="margin-top:10px"><a class="btn btn-primary" href="apply.html?job=warehouse-packer-rotterdam">Apply</a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== SUCCESS STORY (merged) ===== -->
+  <section aria-labelledby="success-title">
+    <div class="story-merged" data-reveal>
+      <div class="story-card">
+        <figure class="story-photo" role="img" aria-label="Candidate working happily in a Dutch workplace"></figure>
+        <div class="story-text">
+          <h2 id="success-title" data-i18n="story_title">Success Story</h2>
+          <p class="quote" data-i18n="story_quote">Finding my first job here changed everything. The mock interviews and CV help gave me the confidence I needed.</p>
+          <div class="byline" data-i18n="story_name">Amina</div>
+          <div class="role" data-i18n="story_role">Hired as Junior IT Support · Rotterdam</div>
+          <div class="story-cta">
+            <a href="#jobs" class="btn btn-primary" data-i18n="cta_view_roles">See open roles</a>
+            <a href="#contact" class="btn" data-i18n="cta_partner">Partner with us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="container" data-reveal>
+    <div class="section-head">
+      <h2 data-i18n="contact_title">Contact us</h2>
+      <p class="muted" data-i18n="contact_sub">Tell us what you’re looking for. We’ll get back quickly.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px">
+      <form onsubmit="event.preventDefault();alert('Concept preview only');">
+        <select name="iam" aria-label="I am">
+          <option value="candidate" data-i18n="opt_candidate">I am a candidate</option>
+          <option value="employer" data-i18n="opt_employer">I am an employer</option>
+        </select>
+        <input name="name" placeholder="Your name" data-i18n-placeholder="ph_name" required />
+        <input name="_replyto" type="email" placeholder="Email" data-i18n-placeholder="ph_email" required />
+        <textarea name="message" placeholder="Tell us what you need" data-i18n-placeholder="ph_message"></textarea>
+        <button type="submit" class="btn btn-primary" data-i18n="btn_send">Send message</button>
+      </form>
+      <div class="card" style="min-height:auto">
+        <h3 data-i18n="org_name">Refugee Work Agency</h3>
+        <p class="muted" data-i18n="org_blurb">Based in the Netherlands · Serving employers nationwide</p>
+        <p style="margin-top:6px"><span data-i18n="label_email">Email</span>: info@example.org<br/><span data-i18n="label_phone">Phone</span>: 06 1234 5678</p>
+        <p class="muted" data-i18n="org_note">Replace with real contact details once approved.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div>© <span id="year"></span> <span data-i18n="brand_name">Refugee Work Agency</span> · <span data-i18n="demo">Demo</span></div>
+      <div style="display:flex;gap:14px"><a href="#about" data-i18n="nav_about">About</a><a href="#jobs" data-i18n="nav_jobs">Jobs</a><a href="#contact" data-i18n="nav_contact">Contact</a></div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js" defer></script>
+</body>
+</html>
